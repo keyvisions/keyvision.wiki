@@ -7,7 +7,8 @@ Enable SSH
 
 Follow:
 * [http://www.raspberryconnect.com/network/item/331-raspberry-pi-auto-wifi-hotspot-switch-no-internet-routing](http://www.raspberryconnect.com/network/item/331-raspberry-pi-auto-wifi-hotspot-switch-no-internet-routing)
-* [http://isticktoit.net/?p=1383](http://isticktoit.net/?p=1383)[https://github.com/girst/hardpass-sendHID](https://github.com/girst/hardpass-sendHID)
+* [http://isticktoit.net/?p=1383](http://isticktoit.net/?p=1383)
+* [https://github.com/girst/hardpass-sendHID](https://github.com/girst/hardpass-sendHID)
 * [http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/)
 * [https://www.danpurdy.co.uk/web-development/raspberry-pi-kiosk-screen-tutorial/](https://www.danpurdy.co.uk/web-development/raspberry-pi-kiosk-screen-tutorial/)
 
